@@ -1,0 +1,5 @@
+Agent: வணக்கம்! நான் Karthink, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல எங்களோட Serenity Hills project-ல 3 B H K, அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது — interested-ஆ இருக்கீங்களா?
+User: Illa, not interested.
+Agent: சரிங்க, Emaar Serenity Hills-ல 3 B H K, அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது. ஒரு தடவை site visit வந்து பாருங்க, உங்களுக்கு location, amenities எல்லாமே பிடிக்கும்.
+User: No, I don't want it.
+Agent: I understand. Thank you for your time.

@@ -1,0 +1,14 @@
+Agent: வணக்கம்! நான் Karthik, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல எங்களோட Serenity Hills project-ல 3 B H K apartment அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது. உங்களுக்கு interest இருக்கா?
+User: ஆ இன்ட்ரஸ்ட் இருக்கு ப்ரோ.
+Agent: சூப்பர்! உங்க requirement என்ன? Family-க்கா இல்ல investment-க்கா பாக்குறீங்க? Budget எவ்வளவு வரைக்கும் பாக்குறீங்க?
+User: I'm looking for investment. Which area is this in? Is the location correct?
+User: Illa illa family-kku paakuren actually ippo
+User: Okay.
+Agent: Ah, investment-க்கா பாக்குறீங்க, சரி சரி. Location 86, New Gurugram. இப்போதைக்கு property
+User: CSK evlo varudhu?
+User: Illa illa family-kku paakuren actually ippo Okay. CSK evlo varudhu?
+Agent: Ah okay, family-kku paakuringa, சரி சரி. CSK-ன்னா? நீங்க property-யோட price பத்தி கேக்குறீங்களா? 3 B H K-க்கு அறுபத்தி ஐந்து லட்சம்-ல இருந்து எண்பத்தி ஐந்து லட்சம் வரைக்கும் இருக்கு.
+User: Hmm.
+Agent: Serenity Hills-ல 8 acres of central green space இருக்கு, அது இல்லாம 20 acres-ல pathways, courtyards, gardens வேற இருக்கு. Kids விளையாட நல்ல space இருக்கும். Weekend-ல வந்து பாக்குறீங்களா?
+User: Illa Vendaam, Not Interested.
+Agent: Okay sir, Emaar Serenity Hills-ல 3 B H K apartment

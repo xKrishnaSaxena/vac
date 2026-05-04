@@ -1,0 +1,21 @@
+Agent: வணக்கம்! நான் Karthik, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல எங்களோட Serenity Hills project-ல 3 B H K, அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது — interested-ஆ இருக்கீங்களா?
+User: Hello, speaking, what is it?
+Agent: நாம Emaar company-ல இருந்து பேசுறோம், 86, New Gurugram-ல Serenity Hills ன்னு ஒரு project launch பண்ணியிருக்கோம். இங்க 3 B H K starting price அறுபத்தி ஐந்து லட்சம் தான். உங்களுக்கு property எதுக்கு வேணும்? Family-க்கா இல்ல investment-க்கா?
+User: I'm looking for investments.
+User: Dundum, Dundum, Dundum.
+User: Problem.
+User: I'm looking for investments. Dundum, Dundum, Dundum. Problem.
+User: Okay.
+Agent: Ah okay, investment-க்கா பாக்கீங்க, சரி சரி. Serenity Hills-ல location growth, connectivity எல்லாமே சூப்பரா இருக்கு. 4 B H K properties இருக்கு, அது starting price தொன்னூற்று
+User: Complete idu illa adhu ungalukku proper
+Agent: Ok, 4 B H K
+Agent: Sorry, எனக்கு clear-ஆ கேட்கல. நீங்க என்ன சொன்னீங்க?
+User: Do you have property on the Nandambakkam side?
+Agent: நாம Emaar company-ல இருந்து பேசுறோம், 86, New Gurugram-ல Serenity Hills ன்னு ஒரு project இருக்கு. Nandambakkam side-ல இப்போதைக்கு project இல்லங்க. 86, New Gurugram-ல இருக்கிற project பத்தி சொல்லவா?
+User: Hello, hello.
+User: Book panreenga indha Saturday 5 PM.
+User: Hello
+User: Hello, hello. Book panreenga indha Saturday 5 PM. Hello
+Agent: Sure! Saturday 5 PM, booked. Address-ஐ WhatsApp-ல அனுப்புறேன். வேற ஏதாவது doubt இருக்கா?
+User: ಇಲ್ಲ ಥ್ಯಾಂಕ್ಸ್.
+Agent: Thank

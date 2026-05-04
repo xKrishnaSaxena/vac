@@ -1,0 +1,21 @@
+Agent: வணக்கம்! நான் Karthik, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல எங்களோட Serenity Hills project-ல 3 B H K apartment அறுபத்தி ஐந்து லட்சத்துல இருந்து start ஆகுது. உங்களுக்கு interested-ஆ இருக்கா?
+User: Interested tha
+Agent: Super! இது investment-க்கா இல்ல உங்க family-க்கா பாக்கிறீங்க?
+User: Investment
+User: Minute.
+User: Investment Minute.
+Agent: Ah, investment-க்கா! Emaar Serenity Hills-ல 8 acres green space, water features, EV charging points மாதிரி நிறைய amenities இருக்கு. Location-ம் பாத்தீங்கன்னா, 86, New Gurugram-ல connectivity சூப்பரா இருக்கும். உங்களுக்கு rough-ஆ budget எவ்வளவு வருது?
+User: 90 lakhs.
+Agent: Okay, 90 lakhs-க்கு உங்களுக்கு 3 B H K-ல நல்ல options இருக்கு. Site visit-க்கு வரீங்களா? அப்போ உங்களுக்கு full-ஆ project details, floor plans எல்லாமே காட்டலாம்.
+User: Mm, okay.
+Agent: Super! Saturday-ஆ இல்ல Sunday-ஆ உங்களுக்கு வசதி?
+User: Sunday.
+Agent: Sunday-ல எத்தனை மணிக்கு வர முடியும்? 10 AM-ஆ, 11 AM-ஆ?
+User: Hmm.
+User: 9:00 AM.
+User: Hmm. 9:00 AM.
+Agent: Sure, Sunday 9 AM-க்கு book பண்றேன். Address-ஐ WhatsApp-ல அனுப்புறேன். வேற ஏதாவது doubt இருக்கா?
+User: No, nothing else.
+User: Okay.
+Agent: Thank you! Bye!
+User: Bye bye

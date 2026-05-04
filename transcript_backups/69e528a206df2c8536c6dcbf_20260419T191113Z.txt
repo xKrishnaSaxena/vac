@@ -1,0 +1,15 @@
+Agent: வணக்கம்! நான் Karthink, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல எங்களோட Serenity Hills project-ல 3 B H K apartments அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது — interested-ஆ இருக்கீங்களா?
+User: Interest
+Agent: Super! இது family-க்காக பாக்கீங்களா இல்ல investment-ஆ?
+User: Investment irukku.
+Agent: Ah, investment side-ஆ? Super! Serenity Hills-ல 8 acres green space, water features, EV charging points மாதிரி நிறைய amenities இருக்கு. Location-ம் growth area-ல இருக்கு. Budget-ல 3 B H K-க்கு எவ்வளவு பாக்கிறீங்க?
+User: 3 BHP na parcel
+Agent: 3 B H K-க்கு அறுபத்தி ஐந்து லட்சம்-ல இருந்து எண்பத்தி ஐந்து லட்சம் வரைக்கும் இருக்கு. 4 B H K பாக்கணும்னா, தொண்ணூத்தி ஐந்து லட்சத்துல இருந்து ஒரு கோடி வரைக்கும் வரும். Site visit-க்கு வரீங்களா? அப்போ உங்களுக்கு full idea கிடைக்கும்.
+User: Okay.
+Agent: Weekend-ல ஒரு site visit வந்து பாருங்க, property-யோட feel கிடைக்கும். Saturday-ஆ இல்ல Sunday-ஆ உங்களுக்கு வசதி? எத்தனை மணிக்கு வரலாம்?
+User: Started.
+Agent: Sure! Saturday 11 AM-க்கு book பண்றேன். Address-ஐ WhatsApp-ல அனுப்புறேன். வேற ஏதாவது doubt இருக்கா?
+Agent: Thanks! Bye!
+User: Illa Saturday
+User: 5:00 PM.
+User: Illa Saturday 5:00 PM.

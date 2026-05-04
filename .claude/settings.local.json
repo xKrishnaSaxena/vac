@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import ast; ast.parse\\(open\\('c:/Users/Farook/Genfox-Works/krishna/voice_agent_core/agent.py', encoding='utf-8'\\).read\\(\\)\\); print\\('Python syntax OK'\\)\")",
+      "Bash(python -c \"import json; json.load\\(open\\('c:/Users/Farook/Genfox-Works/krishna/voice_agent_core/agent_config.json', encoding='utf-8'\\)\\); print\\('JSON valid'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('agent.py', encoding='utf-8'\\).read\\(\\)\\); print\\('OK'\\)\")"
+    ]
+  }
+}

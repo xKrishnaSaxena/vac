@@ -1,0 +1,8 @@
+livekit-agents[google,sarvam,silero,turn-detector]~=1.5
+python-dotenv
+motor 
+google-genai
+aiohttp
+fastapi
+uvicorn[standard]
+pydantic-settings

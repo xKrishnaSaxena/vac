@@ -1,0 +1,30 @@
+Agent: வணக்கம்! நான் Karthik, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல எங்களோட Serenity Hills project-ல 3 BHK apartments அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது. Interested-ஆ இருக்கீங்களா?
+User: Interested irukka sollunga
+Agent: Super! Family-க்காக பாக்குறீங்களா இல்ல investment-ஆ?
+User: cough
+User: ஃபேமிலிக்காக.
+Agent: Hello? கேட்குதா? நீங்க
+User: But.
+User: Hmm.
+Agent: Ah, family-க்காக-ன்னா, இங்க 8 acres central
+User: Just moment.
+User: I am watching.
+User: But. Hmm. Just moment. I am watching.
+Agent: Sure, take your time. இங்க 8 acres central green space இருக்கு, 20+ acres pathways, courtyards, gardens இருக்கு. Kids-க்கு விளையாட நல்லா இருக்கும். Weekend-ல ஒரு site visit வந்து பாருங்க, full-ஆ idea கிடைக்கும்.
+User: But investment-ku enna solreenga?
+Agent: Ah okay, investment side-ஆ பாக்கீங்க, சரி சரி. New Gurugram area இப்போ நல்ல growth-ல இருக்கு, connectivity-ம் சூப்பரா இருக்கு. Long term-ல நல்ல appreciation potential இருக்கு. 3 BHK apartments அறுபத்தி ஐந்து லட்சம்-ல இருந்து ஆரம்பிக்குது. Weekend-ல ஒரு தடவ வந்து பாருங்க, location-ஓட potential புரியும்.
+User: Sure, sure.
+Agent: Super! So, Saturday-ஆ இல்ல Sunday-ஆ உங்களுக்கு visit-க்கு வசதியா இருக்கும்?
+User: Is that needed?
+Agent: ஆமாங்க, site visit-ல வந்து பாத்தா தான் project full-ஆ புரியும், location-ஓட growth potential, amenities எல்லாமே details-ஆ தெரியும். Saturday-ஆ இல்ல Sunday-ஆ உங்களுக்கு non-convenient-ஆ இருக்கும்?
+User: Sunday.
+Agent: Sunday எந்த டைம் உங்களுக்கு வசதி? Morning 10 AM-ஆ இல்ல 11 AM-ஆ?
+User: Two suggestions from the crowd will be less.
+Agent: Sorry, clear-ஆ கேட்கல. Two suggestions from the crowd-ன்னு சொன்னீங்களா?
+User: You suggest.
+User: When the crowd will be less.
+User: You suggest. When the crowd will be less.
+Agent: Okay, crowd கம்மியா இருக்கணும்னா, Sunday morning 10 AM-க்கு வரலாம். Address-ஐ WhatsApp-ல அனுப்புறேன். வேற ஏதாவது doubt இருக்கா?
+User: Hello
+Agent: Sunday morning 10
+User: Okay.

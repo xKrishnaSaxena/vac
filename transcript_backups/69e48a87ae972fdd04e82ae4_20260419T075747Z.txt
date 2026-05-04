@@ -1,0 +1,7 @@
+User: Hmm.
+Agent: வணக்கம்! நான் Karthink, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல
+User: How are you?
+User: Hello, listen.
+Agent: நல்லா இருக்கேன். நீங்க
+Agent: I'm listening.
+User: Yeah.

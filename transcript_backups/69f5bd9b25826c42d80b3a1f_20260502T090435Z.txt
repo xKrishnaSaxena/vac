@@ -1,0 +1,18 @@
+Agent: வணக்கம்! நான் Karthink, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல எங்களோட Serenity Hills project-ல 3 B H K, அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது — interested-ஆ இருக்கீங்களா?
+User: Aa interested-aa irukken
+Agent: சூப்பர்! உங்க family-க்காக பாக்கீங்களா இல்ல investment-ஆ?
+User: Investment
+Agent: அப்போ location growth, connectivity எல்லாம் சூப்பரா இருக்கும் Emaar Serenity Hills-ல. ஒரு தடவ site visit வந்து பாருங்க, உங்களுக்கு full-ஆ idea கிடைக்கும். Weekend-ல எப்போ வரீங்க?
+User: Konjam project pathi explain pannunga
+Agent: Emaar Serenity Hills-ல 8 acres green space, 20+ acres pathways, gardens இருக்கு. Water element, promenade, EV charging points எல்லாம் இருக்குங்க. 3 B H K, அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது. Site visit-ல உங்களுக்கு full details சொல்வாங்க. Weekend-ல ஒரு தடவ வந்து பாருங்க.
+User: Hmm, okay.
+Agent: Weekend-ல Saturday-ஆ இல்ல Sunday-ஆ உங்களுக்கு வசதி?
+User: Okay
+User: Sunday.
+Agent: எத்தனை மணிக்கு வரலாம்? 10 AM-ஆ, 11 AM-ஆ?
+User: Hello.
+User: 4 PM.
+Agent: Sunday 4 PM-க்கு site visit book பண்ணிருக்கேன். Address-ஐ WhatsApp-ல அனுப்புறேன். வேற ஏதாவது doubt இருக்கா?
+User: No, there is nothing else.
+Agent: Thank you for your time! Emaar-ல இருந்து Karthink பேசுனதுக்கு நன்றி. Bye!
+User: Thank you.

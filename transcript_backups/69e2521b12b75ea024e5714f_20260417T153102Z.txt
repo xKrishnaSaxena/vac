@@ -1,0 +1,26 @@
+Agent: வணக்கம்! நான் Karthik, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல எங்களோட Serenity Hills project-ல 3 B H K, அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது — interested-ஆ இருக்கீங்களா?
+User: Interest
+User: Thank you.
+User: Interest Thank you.
+Agent: Oh, okay. Investment-க்கா இல்ல family-க்கா பாக்கீங்க?
+User: Hmm.
+User: Edhukku ungaloda project bettera irukkum? Investment-aa family?
+Agent: I understand. For investment, the location's
+Agent: Serenity Hills-ல 8 acres central green space இருக்கு, அது family-க்கு ரொம்ப நல்லா இருக்கும். Investment-க்கு, location-லோட growth potential-ம், connectivity-யும் சூப்பரா இருக்கும். நீங்க எதுக்கு முக்கியத்துவம் குடுக்குறீங்க?
+User: Almost.
+User: Mustard.
+User: Plus multiply
+User: Almost. Mustard. Plus multiply
+Agent: Sorry, எனக்கு சரியா கேட்கல. என்ன சொன்னீங்க?
+User: Investmentukku thaan paarkiren
+Agent: Ah, investment-க்கா
+Agent: Okay, investment-க்கா பாக்கீங்கன்னா, 86, New Gurugram-ல இருக்கிற Serenity Hills-ல appreciation potential ரொம்ப அதிகம். Plus, Emaar-ல வாங்குறது ஒரு நல்ல investment decision. Weekend-ல வந்து பாக்குறீங்களா? அப்போ உங்களுக்கு full-ஆ idea கிடைக்கும்.
+User: Mm, let's see.
+Agent: Sure, let's see. WhatsApp-ல project brochure அனுப்பவா? Photos-ல தெரியாத feel-ம், amenities-ம் site visit-ல தான் நல்லா தெரியும். Saturday-ஆ இல்ல Sunday-ஆ உங்களுக்கு free-யா இருக்கும்?
+User: Saturday bro.
+Agent: Saturday-ல எத்தனை மணிக்கு வர முடியும்? 10 AM-ஆ, 11 AM-ஆ?
+User: 11 AM fix pannikkalaam
+Agent: Perfect! 11 AM on Saturday. Address-ஐ WhatsApp-ல அனுப்புறேன். வேற ஏதாவது doubt இருக்கா?
+User: இல்ல ப்ரோ வேற எந்த டவுட் இல்ல.
+Agent: Hello? கேட்குதா? Saturday 11 AM-க்கு site
+Agent: Super! Then see you on Saturday. Bye!

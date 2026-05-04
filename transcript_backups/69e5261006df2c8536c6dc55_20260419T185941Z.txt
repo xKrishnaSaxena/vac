@@ -1,0 +1,31 @@
+Agent: வணக்கம்! நான் Karthik, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல எங்களோட Serenity Hills project 3 B H K-ல அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது — interested-ஆ இருக்கீங்களா?
+User: Hello
+User: Hmm.
+User: Yes sir.
+Agent: investment-ஆ family-ஆ பாக்கீங்க?
+User: Investment
+Agent: Okay, investment-ஆ. Budget roughly எவ்வளவு பாக்கீங்க?
+User: Hmm
+User: Aur 80 lakh
+Agent: budget
+Agent: 80 லட்சம்-ஆ, சரி சரி. எப்போ move-in plan பண்றீங்க?
+User: Yes
+User: This year.
+User: Yes This year.
+Agent: Serenity Hills-ல 3 B H K-ல 80 லட்சம் பட்ஜெட்-ல நல்ல options இருக்குங்க. Location-ஓட growth potential, connectivity எல்லாம் investment-க்கு ரொம்ப நல்லா இருக்கும். Weekend-ல ஒரு site visit வந்து பாருங்க, full-ஆ idea கிடைக்கும். Saturday-ஆ Sunday-ஆ உங்களுக்கு வசதி?
+User: Okay.
+User: Hmm Okay.
+Agent: Saturday-ஆ இல்ல Sunday-ஆ உங்களுக்கு வசதி?
+User: Monday
+Agent: Sorry sir, site visit-க்கு Saturday or Sunday தான் available. Which day works for you?
+User: Sunday.
+Agent: Sunday-ல எத்தனை மணிக்கு? 10 AM-ஆ, 11 AM-ஆ?
+User: Two A.
+User: 2 AM.
+User: Two A. 2 AM.
+Agent: 2 AM-க்கு site visit-ஆ? Sir, அது ரொம்ப early-ஆ இருக்குமே. Morning 10 AM to 6 PM வரைக்கும் available. Which time works for you?
+User: Yes.
+User: Yes. Okay.
+Agent: Sunday-ல 10 AM-க்கு book பண்றேன். Address-ஐ WhatsApp-ல அனுப்புறேன். வேற ஏதாவது doubt இருக்கா?
+User: No, in the zone.
+Agent: Sure sir. Sunday 10 AM-க்கு book பண்ணிட்டேன். Have a great day!

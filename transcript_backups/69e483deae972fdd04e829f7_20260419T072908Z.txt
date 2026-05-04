@@ -1,0 +1,8 @@
+User: to voicemail.
+User: The person you're trying to reach is not available.
+Agent: வணக்கம்! நான் Karthik, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல
+User: At the tone.
+User: Please record your message.
+User: When you have finished recording, you may hang up.
+User: to voicemail. The person you're trying to reach is not available. At the tone. Please record your message. When you have finished recording, you may hang up.
+Agent: வணக்கம்! நான் Karthik, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல எங்களோட Serenity Hills project-ல 3 B H K apartments அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது. ஒரு தடவ வந்து பாருங்க, location ரொம்ப நல்லா இருக்கு. Call back பண்ணுங்க. நன்றி.

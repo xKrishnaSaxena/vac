@@ -1,0 +1,32 @@
+Agent: வணக்கம்! நான் Karthik, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல எங்களோட Serenity Hills project-ல 3 B H K apartment அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது. உங்களுக்கு interested-ஆ இருக்கா?
+User: Yes
+User: Okay.
+Agent: சூப்பர்! உங்களுக்கு family-க்காக பாக்கிறீங்களா இல்ல investment-க்காக பாக்கிறீங்களா?
+User: Family car
+User: Hello
+Agent: Ah okay, family-க்காக பாக்கீங்க. Serenity Hills-ல 8 acres green space, 20+ acres pathways, gardens இருக்கு. Kids-க்கு விளையாட நல்ல space இருக்கும். Weekend-ல ஒரு site visit வந்து பாருங்க, full-ஆ idea கிடைக்கும். Saturday-ஆ இல்ல Sunday-ஆ உங்களுக்கு
+User: Okay. Hello
+User: Manchurian
+User: Enakku Saturday, Sunday
+User: It won't come correctly.
+Agent: Hello! கேட்குதா? Saturday-ஆ
+User: Enakku Saturday, Sunday It won't come correctly.
+Agent: சரி, உங்களுக்கு Saturday, Sunday
+Agent: Hello? கேட்குதா? Saturday-ஆ
+Agent: Okay, Saturday-ல எத்தனை மணிக்கு வரீங்க? 10 AM-ஆ, 11 AM-ஆ?
+User: Saturday enakku work aagathu. Monday paarkalaamaa?
+Agent: definitely, Monday-ல எத்தனை மணிக்கு வரீங்க? 10 AM-ஆ, 11 AM-ஆ?
+User: 3 PM.
+User: Free.
+Agent: சரி, Monday 3 PM-க்கு site visit book
+Agent: Address-ஐ WhatsApp-ல அனுப்புறேன். வேற ஏதாவது doubt இருக்கா?
+User: One hundred twenty.
+User: இந்த இடம்.
+User: Can I know where it is?
+Agent: Hello?
+User: இந்த இடம். Can I know where it is?
+Agent: Serenity Hills, 86, New Gurugram-ல இருக்கு. Site visit-ல வந்து பாருங்க, location-num நல்லா புரியும்.
+User: Unga peru enna?
+Agent: என் பெயர் Karthik. Emaar-ல இருந்து பேசுறேன்.
+User: Hmm.
+User: Okay Karthik.

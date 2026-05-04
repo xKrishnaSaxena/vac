@@ -1,0 +1,10 @@
+Agent: வணக்கம்! நான் Karthink, Emaar-ல இருந்து பேசுறேன். 86, New Gurugram-ல எங்களோட Serenity Hills project-ல 3 B H K apartment அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது. உங்களுக்கு interest இருக்கா?
+User: Yes yes, all right.
+Agent: நான் கேட்டது உங்களுக்கு interest இருக்கான்னுங்க. 3 B H K apartment அறுபத்தி ஐந்து லட்சம்-ல இருந்து start ஆகுது. உங்களுக்கு interest இருக்கா?
+User: You do.
+User: Okay.
+User: Hello
+User: Okay. Hello
+User: Naan investment purpose-ku paarthu
+Agent: Ah okay, 3 B H K apartment-ல interest இருக்குறீங்களா? சரி சரி. இது உங்க family-க்கா இல்ல investment-க்கா பாக்குறீங்க?
+Agent: Sure, investment-purpose-ku paakuradhula, Serenity Hills-la 8 acres central green space, water feature, EV charging points lam irukku. Ithula 3 B H K apartment 65 lakhs la irundhu 85 lakhs varaikum, 4 B H K apartment 95 lakhs la irundhu 1 crore varaikum irukku. Ungalukku ethana B H K paake reenga?
